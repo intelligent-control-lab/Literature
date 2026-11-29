@@ -110,7 +110,7 @@
   abstract={The development of automated vehicles brings new challenges to road safety. The behavior of the automated vehicles should be carefully designed in order to interact with the environment and other vehicles efficiently and safely. This paper is focused on the learning and decision making methods for the automated vehicles towards safe freeway driving. Based on a multi-agent traffic model, the decision making problem is posed as an optimal control problem, which is solved by 1) behavior classification and trajectory prediction of the surrounding vehicles, and 2) a unique parallel planner architecture which addresses the efficiency goal and the safety goal separately. The simulation results demonstrate the effectiveness of the algorithm.}
 }
 
-@incollection{liu2017designing,
+@incollection{liu2017designing_chapter,
   index={B1},
   title={Designing the Robot Behavior for Safe Human--Robot Interactions},
   author={Liu, Changliu and Tomizuka, Masayoshi},
@@ -122,7 +122,7 @@
   abstract={Recent advances in robotics suggest that human robot interaction (HRI) is no longer a fantasy, but is happening in various fields such as industrial robots, autonomous vehicles and medical robots. Human safety is one of the biggest concerns in HRI. As humans will respond to the robot's movement, interactions need to be considered explicitly by the robot. A systematic approach to design the robot behavior towards safe HRI is discussed in this chapter. By modeling the interactions in a multi-agent framework, the safety issues are understood as conflicts in the multi-agent system. By mimicking human's social behavior, the robot's behavior is constrained by the "no-collision" social norm and the uncertainties it perceives for human motions. An efficient action is then found within the constraints. Both analysis and human-involved simulation verify the effectiveness of the method.}
 }
 
-@phdthesis{liu2017designing,
+@phdthesis{liu2017designing_thesis,
   index={T0},
   title={Designing robot behavior in human-robot interactions},
   author={Liu, Changliu},
@@ -787,53 +787,53 @@
   abstract={Deep neural networks are widely used for nonlinear function approximation with applications spanning from computer vision to control. Although these networks involve the composition of simple arithmetic operations, it can be very challenging to verify whether a particular network satisfies certain input-output properties. This article surveys methods that have emerged recently for soundly verifying such properties. These methods borrow insights from reachability analysis, optimization, and search. We discuss fundamental differences and connections between existing algorithms. In addition, we provide pedagogical implementations of existing methods and compare them on a set of benchmark problems.}
 }
 
-@article{grover2021simultaneously,
+@inproceedings{grover2021simultaneously,
   index={W},
   title={Simultaneously learning safety margins and task parameters of multirobot systems},
   author={Grover, Jaskaran Singh and Liu, Changliu and Sycara, Katia},
-  journal={RSS BI-MAS Workshop},
+  booktitle={RSS BI-MAS Workshop},
   year={2021},
   url={https://jaskaransgrover.github.io/files/RSS_Workshop.pdf},
   abstract={We present an algorithm for learning constraint and objective function parameters of optimization-based controllers used in multirobot systems. Our proposed approach uses position-velocity measurements of each robot in the team to perform this inference. The motivation to learn these parameters stems from the need to infer an agent’s intent for accurate predictions of motion in a multiagent system. We develop an extension of our prior work in which we performed task learning assuming constraint parameters were known. In this work, we perform simultaneous learning of constraint and cost function parameters by posing it as a constrained nonconvex optimization problem. The cost function parameters that we learn encode information of the task being performed by each robot in the team whereas the constraint parameters encode information about individual safety margin distances and size of the safe control set for each robot. Our simulation results show the accurate reconstruction of both the constraint and cost function parameters and we analyze some failure cases.}
 }
 
 
-@article{wei2021online,
+@inproceedings{wei2021online,
   index={W},
   title={Online Verification of Deep Neural Networks under Domain or Weight Shift},
   author={Wei, Tianhao and Liu, Changliu},
-  journal={RSS R4P Workshop},
+  booktitle={RSS R4P Workshop},
   year={2021},
   url={https://arxiv.org/abs/2106.12732},
   abstract={Although neural networks are widely used, it remains challenging to formally verify the safety and robustness of neural networks in real-world applications. Existing methods are designed to verify the network before deployment, which are limited to relatively simple specifications and fixed networks. These methods are not ready to be applied to real-world problems with complex and/or dynamically changing specifications and networks. To effectively handle such problems, verification needs to be performed online when these changes take place. However, it is still challenging to run existing verification algorithms online. Our key insight is that we can leverage the temporal dependencies of these changes to accelerate the verification process. This paper establishes a novel framework for scalable online verification to solve real-world verification problems with dynamically changing specifications and/or networks. We propose three types of acceleration algorithms: Branch Management to reduce repetitive computation, Perturbation Tolerance to tolerate changes, and Incremental Computation to reuse previous results. Experiment results show that our algorithms achieve up to 100× acceleration, and thus show a promising way to extend neural network verification to real-world applications.}
 }
 
 
-@article{liu2021iada,
+@inproceedings{liu2021iada,
   index={W},
   title={IADA: Iterative Adversarial Data Augmentation Using Formal Verification and Expert Guidance},
   author={Liu, Ruixuan and Liu, Changliu},
-  journal={ICML Workshop on Human in the Loop Learning},
+  booktitle={ICML Workshop on Human in the Loop Learning},
   year={2021},
   url={https://arxiv.org/abs/2108.06871},
   abstract={Neural networks (NNs) are widely used for classification tasks for their remarkable performance. However, the robustness and accuracy of NNs heavily depend on the training data. In many applications, massive training data is usually not available. To address the challenge, this paper proposes an iterative adversarial data augmentation (IADA) framework to learn neural network models from an insufficient amount of training data. The method uses formal verification to identify the most "confusing" input samples, and leverages human guidance to safely and iteratively augment the training data with these samples. The proposed framework is applied to an artificial 2D dataset, the MNIST dataset, and a human motion dataset. By applying IADA to fully-connected NN classifiers, we show that our training method can improve the robustness and accuracy of the learned model. By comparing to regular supervised training, on the MNIST dataset, the average perturbation bound improved 107.4%. The classification accuracy improved 1.77%, 3.76%, 10.85% on the 2D dataset, the MNIST dataset, and the human motion dataset respectively.}
 }
 
-@article{wang2021hierarchical,
+@inproceedings{wang2021hierarchical,
   index={W},
   title={Hierarchical Adaptable and Transferable Networks (HATN) for Driving Behavior Prediction},
   author={Wang, Letian and Hu, Yeping and Sun, Liting and Zhan, Wei and Tomizuka, Masayoshi and Liu, Changliu},
-  journal={NeurIPS workshop on Machine Learning for Autonomous Driving},
+  booktitle={NeurIPS workshop on Machine Learning for Autonomous Driving},
   year={2021},
   url={https://arxiv.org/pdf/2111.00788.pdf},
   abstract={When autonomous vehicles still struggle to solve challenging situations during on-road driving, humans have long mastered the essence of driving with efficient transferable and adaptable driving capability. By mimicking humans' cognition model and semantic understanding during driving, we present HATN, a hierarchical framework to generate high-quality driving behaviors in multi-agent dense-traffic environments. Our method hierarchically consists of a high-level intention identification and low-level action generation policy. With the semantic sub-task definition and generic state representation, the hierarchical framework is transferable across different driving scenarios. Besides, our model is also able to capture variations of driving behaviors among individuals and scenarios by an online adaptation module. We demonstrate our algorithms in the task of trajectory prediction for real traffic data at intersections and roundabouts, where we conducted extensive studies of the proposed method and demonstrated how our method outperformed other methods in terms of prediction accuracy and transferability.}
 }
 
-@article{wang2021online,
+@inproceedings{wang2021online,
   index={W},
   title={Online Adaptation of Neural Network Models by Modified Extended Kalman Filter for Customizable and Transferable Driving Behavior Prediction},
   author={Wang, Letian and Hu, Yeping and Liu, Changliu},
-  journal={AAAI Workshop HCSSL},
+  booktitle={AAAI Workshop HCSSL},
   year={2021},
   url={https://paperswithcode.com/paper/online-adaptation-of-neural-network-models-by},
   abstract={High fidelity behavior prediction of human drivers is crucial for efficient and safe deployment of autonomous vehicles, which is challenging due to the stochasticity, heterogeneity, and time-varying nature of human behaviors. On one hand, the trained prediction model can only capture the motion pattern in an average sense, while the nuances among individuals can hardly be reflected. On the other hand, the prediction model trained on the training set may not generalize to the testing set which may be in a different scenario or data distribution, resulting in low transferability and generalizability. In this paper, we applied a τ-step modified Extended Kalman Filter parameter adaptation algorithm (MEKFλ) to the driving behavior prediction task, which has not been studied before in literature. With the feedback of the observed trajectory, the algorithm is applied to neural-network-based models to improve the performance of driving behavior predictions across different human subjects and scenarios. A new set of metrics is proposed for systematic evaluation of online adaptation performance in reducing the prediction error for different individuals and scenarios. Empirical studies on the best layer in the model and steps of observation to adapt are also provided.}
@@ -980,27 +980,27 @@
   index = {C48},
   author = {Jaskaran Grover and Nishant Mohanty and Wenhao Luo and Changliu Liu and Katia Sycara},
   title ={Noncooperative Herding With Control Barrier Functions: Theory and Experiments},
-  journal = {IEEE Conference on Decision and Control},
+  booktitle = {IEEE Conference on Decision and Control},
   year={2022},
   url={https://arxiv.org/pdf/2204.10945.pdf}
 }
 
-@article{grover2022semantically,
+@inproceedings{grover2022semantically,
   index = {C49},
   author = {Jaskaran Grover and Yiwei Lyu and Wenhao Luo and Changliu Liu and John Dolan and Katia Sycara},
   title ={Semantically-Aware Pedestrian Intent Prediction With Barrier Functions and Mixed-Integer Quadratic Programming},
-  journal = {IFAC Workshop on Cyber-Physical Human Systems},
+  booktitle = {IFAC Workshop on Cyber-Physical Human Systems},
   year={2022},
   url={https://webpages.charlotte.edu/wluo4/publications/IFAC_CPHS_2022_Pedestrian_Intent_Prediction.pdf},
   award = {Best Student Paper Finalist}
 }
 
-@article{liu2022task,
+@inproceedings{liu2022task,
   index = {C50},
   author = {Ruixuan Liu and Rui Chen and Changliu Liu},
   robot = {fanuc, kinova},
   title ={Task-agnostic Adaptation for Safe Human-robot Handover},
-  journal = {IFAC Workshop on Cyber-Physical Human Systems},
+  booktitle = {IFAC Workshop on Cyber-Physical Human Systems},
   year={2022},
   link={https://www.sciencedirect.com/science/article/pii/S2405896323001295},
   award = {Best Student Paper Award},
@@ -1023,7 +1023,7 @@
   index = {C52},
   author = {Ankur Deka and Changliu Liu and Katia Sycara},
   title ={ARC - Actor Residual Critic for Adversarial Imitation Learning},
-  journal = {Conference on Robot Learning},
+  booktitle = {Conference on Robot Learning},
   year={2022},
   pages={1446--1456},
   organization={PMLR},
@@ -1034,7 +1034,7 @@
   index = {C53},
   author = {Simin Liu and Changliu Liu and John Dolan},
   title ={Safe Control Under Input Limits with Neural Control Barrier Functions},
-  journal = {Conference on Robot Learning},
+  booktitle = {Conference on Robot Learning},
   year={2022},
   url={https://arxiv.org/abs/2211.11056}
 }
@@ -1335,12 +1335,12 @@
   publisher={Springer International Publishing Cham}
 }
 
-@article{liu2023robotic,
+@inproceedings{liu2023robotic,
   index={W},
   title={Robotic LEGO Assembly and Disassembly from Human Demonstration},
   robot={fanuc},
   author={Liu, Ruixuan and Sun, Yifan and Liu, Changliu},
-  journal={ACC Workshop on Recent Advancement of Human Autonomy Interaction and Integration},
+  booktitle={ACC Workshop on Recent Advancement of Human Autonomy Interaction and Integration},
   year={2023},
   url={https://arxiv.org/abs/2305.15667},
   video={https://www.youtube.com/embed/CRIKbV_0TvU?si=uBjQNxoIZC3q7kd0},
@@ -1398,6 +1398,36 @@
   url={https://arxiv.org/abs/2309.11010},
   year={2023},
   teaser={https://github.com/waynekyrie/waynekyrie.github.io/blob/master/images/SaLfD.gif?raw=true}
+}
+
+%%%%%%% 2026 %%%%%%%%%
+@article{yu2026brickcraftduo,
+  index = {U},
+  title = {BrickCraft-Duo: Efficient Dual-Arm Skill Learning and Refinement for Compositional Long-Horizon Assembly},
+  author = {Yu, Jichuan and Xiao, Zhenyu and Wang, Ze and Liu, Ruixuan and Liu, Changliu and Hu, Chuxiong},
+  journal = {arXiv:2609.28281},
+  year = {2026},
+  eprint = {2609.28281},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url = {https://arxiv.org/abs/2609.28281},
+  info = {https://jichuan-yu.github.io/BrickCraft-Duo},
+  abstract = {Interlocking brick assembly provides a representative testbed for evaluating real-world robotic manipulation capabilities, where diverse structural designs, complex inter-step dependencies, intricate mechanical interactions, and tight insertion tolerances pose substantial challenges. We present BrickCraft-Duo, a modular framework for long-horizon dual-arm collaborative assembly of interlocking bricks through data-efficient skill learning and composition. BrickCraft-Duo learns reusable single- and dual-arm assembly skills from diverse demonstrations, with bilateral symmetry alignment facilitating skill sharing across symmetric arms and assembly-support role assignments. Guided by stability-aware assembly reasoning, BrickCraft-Duo composes heterogeneous skills to achieve autonomous long-horizon execution and further integrates human-in-the-loop correction for targeted skill refinement. The resulting system achieves long-horizon success rates of at least 60 percent and step-level completion rates of at least 95 percent across five real-world assembly tasks involving partially supported configurations, with horizons of up to nine steps.}
+}
+
+@article{pun2026brickwright,
+  index = {U},
+  title = {BrickWright: Agentic Creation of Physically Feasible Brick Builds},
+  author = {Pun, Ava and Dai, Kevin and Chen, Sally and Jones, Maxwell and Liu, Ruixuan and Deng, Kangle and Liu, Changliu and Agrawala, Maneesh and Ramanan, Deva and Zhu, Jun-Yan},
+  journal = {arXiv:2610.31651},
+  year = {2026},
+  eprint = {2610.31651},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url = {https://arxiv.org/abs/2610.31651},
+  info = {https://avalovelace1.github.io/brickwright/},
+  repository = {https://github.com/AvaLovelace1/brickwright},
+  abstract = {BrickWright enables pre-trained coding agents to generate high-fidelity, physically feasible LEGO builds from text or image prompts. It equips agents with BrickLayer, a Python toolkit for brick build creation and validation, and guides them through a plan-execute-validate loop that checks parts, collisions, floating components, and connectivity. BrickWright improves build quality and physical validity while remaining compatible with multiple agent backends.}
 }
 
 @article{grover2023,
@@ -1615,7 +1645,7 @@
   index = {C79},
   title={Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation},
   author={He, Tairan and Luo, Zhengyi and Xiao, Wenli and Zhang, Chong and Kitani, Kris and Liu, Changliu and Shi, Guanya},
-  journal={IEEE/RSJ International Conference on Intelligent Robots and Systems},
+  booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems},
   year={2024}
 }
 
@@ -1703,12 +1733,13 @@
   abstract={Research in robotic planning with temporal logic specifications, such as syntactically co-safe Linear Temporal Logic (sc-LTL), has relied on single formulas. However, as task complexity increases, sc-LTL formulas become lengthy, making them difficult to interpret and generate, and straining the computational capacities of planners. To address this, we introduce a hierarchical structure to sc-LTL specifications with both syntax and semantics, proving it to be more expressive than flat counterparts. We conducted a user study that compared the flat sc-LTL with our hierarchical version and found that users could more easily comprehend complex tasks using the hierarchical structure. We develop a search-based approach to synthesize plans for multi-robot systems, achieving simultaneous task allocation and planning. This method approximates the search space by loosely interconnected sub-spaces, each corresponding to an sc-LTL specification. The search primarily focuses on a single sub-space, transitioning to another under conditions determined by the decomposition of automatons. We develop multiple heuristics to significantly expedite the search. Our theoretical analysis, conducted under mild assumptions, addresses completeness and optimality. Compared to existing methods used in various simulators for service tasks, our approach improves planning times while maintaining comparable solution quality.}
 }
 
-@article{yu2024robustifying,
-  index = {U},
-  title={Robustifying Long-term Human-Robot Collaboration through a Intent- and Progress-Aware Framework}, 
+@article{yu2026robustifying,
+  index = {C120},
+  title={Robustifying Long-term Human-Robot Collaboration through an Intent- and Progress-Aware Framework}, 
   author={Peiqi Yu and Yuner Zhang and Abulikemu Abuduweili and Jianlin Dou and Ruixuan Liu and Changliu Liu},
   robot={kinova},
-  year={2024},
+  booktitle={IFAC CPHS},
+  year={2026},
   journal={arXiv:2411.15711},
   url={https://arxiv.org/abs/2411.15711},
   video={https://www.youtube.com/embed/2kkANN9ueVY},
@@ -2311,11 +2342,10 @@ Together, these contributions demonstrate how reachable sets can serve as a vers
 }
 
 @article{zheng2026contingency,
-      index = {U},
+      index = {J44},
       title={Contingency Planning for Safety-Critical Autonomous Vehicles: A Review and Perspectives}, 
       author={Lei Zheng and Luyao Zhang and Peiqi Yu and Yifan Sun and Sergio Grammatico and Jun Ma and Changliu Liu},
-      journal={arXiv:2601.14880},
-      info={https://fdkoopman.github.io/},
+      journal={Annual Review in Control},
       year={2026},
       eprint={2601.14880},
       archivePrefix={arXiv},
@@ -2361,10 +2391,10 @@ Together, these contributions demonstrate how reachable sets can serve as a vers
 }
 
 @article{wen2026bricksim,
-      index = {U},
+      index = {J46},
       title={BrickSim: A Physics-Based Simulator for Manipulating Interlocking Brick Assemblies}, 
       author={Haowei Wen and Ruixuan Liu and Weiyi Piao and Siyu Li and Changliu Liu},
-      journal={arXiv:2603.16853},
+      journal={IEEE Robotics and Automation Letters},
       year={2026},
       eprint={2603.16853},
       archivePrefix={arXiv},
@@ -2408,11 +2438,11 @@ Together, these contributions demonstrate how reachable sets can serve as a vers
 }
 
 @article{yu2026brickcraft,
-      index={U},
+      index={J45},
       title={BrickCraft: Visuomotor Skill Composition with Situated Manual Guidance for Long-Horizon Interlocking Brick Assembly}, 
       author={Jichuan Yu and Bowei Li and Zhenran Tang and Guanxing Lu and Chuxiong Hu and Ruixuan Liu and Changliu Liu},
       year={2026},
-      journal={arXiv:2605.07605},
+      journal={IEEE Robotics and Automation Letters},
       url={https://arxiv.org/abs/2605.07605}, 
       video={https://www.youtube.com/embed/sZ7zSOQCEgQ?si=mtj4F7nGgCd7Xprb},
       info={https://intelligent-control-lab.github.io/BrickCraft/},
@@ -2473,6 +2503,7 @@ Together, these contributions demonstrate how reachable sets can serve as a vers
       year={2026},
       booktitle={Conference on Robot Learning},
       url={https://arxiv.org/abs/2606.26588},
+      info={https://pyywill.github.io/restruct-corl2026/},
       abstract={A central challenge in deploying learned robot policies is inference-time behavior steering: redirecting a policy at test time to satisfy user preferences not anticipated during training, without retraining. Existing methods fail in two modes: end-to-end methods require fine-tuning or expert-level guidance, while neuro-symbolic methods rely on predefined symbols whose edits can result in logically reasonable but physically infeasible plans. To address this challenge, we propose ReStruct, which builds upon a neural automaton policy that decomposes a visuomotor policy into a high-level state-machine skeleton capturing task structure and a low-level continuous controller represented as a residual policy. Specifically, ReStruct adopts the automaton to represent the preference and incorporates it into the skeleton through a synchronous product, thereby reconfiguring the task structure. With the controller kept frozen, the action priors provided by the skeleton are updated accordingly to enable physically-aware control under a modified task structure. Extensive experiments from simulation and real-world show that ReStruct steers a wide range of preferences, from object-centric specifications to temporal-logic constraints, and after steering surpasses existing methods, exceeding VLA models in both task success and preference-following by up to 25\%.}
 }
 
@@ -2511,6 +2542,7 @@ We evaluate ManiSkillFormer on a dual-arm robot across demonstration-free pick-a
   year = {2026},
   month = sep,
   doi = {10.48550/arXiv.2609.24563},
+  video = {https://www.youtube.com/embed/vXsoZtXAWTg?si=XfmHzETOm1Qmeu_0},
   eprint = {2609.24563},
   archivePrefix = {arXiv},
   primaryClass = {cs.RO},
@@ -2518,4 +2550,44 @@ We evaluate ManiSkillFormer on a dual-arm robot across demonstration-free pick-a
   info = {https://boweili666.github.io/ARSTAG/},
   teaser = {https://boweili666.github.io/ARSTAG/assets/tasks-overview-full.webp},
   abstract = {ARSTAG automates the creation of robot policy training data from one RGB image and a language instruction. Coordinated language agents reconstruct task-relevant simulation scenes, produce feasible robot demonstrations, and diversify the data using task-consistent randomization. Evaluation covers seven manipulation tasks and three visuomotor policy architectures on a dual-arm robot. The pi0.5 policy achieves 74.6 percent average real-world success. Ablations indicate improved robustness from randomization and better performance with larger generated datasets.}
+}
+
+@inproceedings{wen2026robofin3d,
+  index={W},
+  title={{RoboFin3D}: A Sim-to-Real Platform for Robotic Surface Finishing},
+  author={Haowei Wen and Shangtao Li and Vaibhav Sanjay and Philip Huang and Jiaoyang Li and Changliu Liu},
+  booktitle={IROS 2026 Workshop on Sim2Real and Classical Control: From Rigorous Theory to Data-Driven Robotics},
+  year={2026},
+  eprint={2609.37560},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2609.37560},
+  poster={https://sim2realgap.github.io/sim2real-and-control-workshop-iros2026/images/posters/poster_40.pdf},
+  video={https://www.youtube.com/embed/ckaEof9llVI?si=j5CFFnnADGb1gVBC},
+  slides={https://intelligent-control-lab.github.io/RoboFin3D-Talk/},
+  abstract={Grinding and sanding are fundamental processes in industrial robotic surface finishing. However, physical trials are expensive and consume workpieces, making reproducible experiments difficult. We present RoboFin3D, a sim-to-real platform built on Isaac Sim and the Newton physics engine, that provides physics-based grinding and sanding simulation for cheap and repeatable robotic surface finishing experiments. RoboFin3D utilizes a signed distance field (SDF) to model the changing geometry of the workpiece, enabling contact computation, live updates and rendering without an intermediate mesh. It additionally uses a separate surface field to model progressive surface appearance change during sanding. We also introduce WeldGen, a weld sampling module, to generate weld beads on 8,918 real-world workpiece meshes for providing diverse simulation assets. The simulation parameters are calibrated on real experimental results and our evaluation demonstrates our simulation's fidelity against the real world. We also demonstrate that simulation-generated data can be used to improve the performance of perception models. Simulation-only fine-tuning of SAM2 improves IoU for segmentation of unsanded regions from 77.15% to 84.47%, while combined synthetic and real training reaches 97.41%.}
+}
+
+@article{pan2026good,
+  index = {U},
+  title = {What Makes a Good Symbol for Hybrid Discrete--Continuous Planning?},
+  author = {Pan, Yiyuan and Liu, Changliu and Mao, Jiayuan},
+  journal = {arXiv:2610.23010},
+  year = {2026},
+  url = {https://arxiv.org/abs/2610.23010},
+  info = {https://pyywill.github.io/good-symbols/},
+  teaser = {https://pyywill.github.io/good-symbols/media/hero.jpg},
+  abstract = {The physical world has continuous state and action spaces, yet robot planning often benefits from hybrid discrete-continuous formulations that explicitly expose combinatorial structure, such as contact modes or discrete primitive actions. Existing methods typically rely on human-defined symbol sets or symbols derived from language supervision, without asking what makes a symbol computationally useful. In this paper, we take an inference-algorithm--centric view to define usefulness: a good symbol should expose the discrete commitments that simplify solving the original planning problem. We first introduce the concept of solver-sufficient symbolization by studying finite-horizon piecewise-affine systems, for which solver sufficiency can be precisely characterized, and develop a counterexample-guided algorithm for symbol invention. We then extend this principle to invent symbols for optimization objectives parameterized by general neural networks as energy functions, showing that solver-sufficient symbols can nevertheless be induced from their continuous optimization landscapes. Experiments on simulated and real-robot tasks show that the resulting symbols reduce solving cost while preserving solution quality, while also improving interpretability and steerability. Furthermore, our theoretical and algorithmic insights help explain why certain human-defined symbols are computationally useful.}
+}
+
+@article{bao2026accidentexploitingsafetyfilter,
+  index = {U},
+  title = {Not an Accident: Exploiting Safety Filter Inadequacy in Humanoid Robots},
+  author = {Tiffany Bao and Shangtao Li and Yifan Sun and Mengwen He and Bowei Li and Alden Wang and Changliu Liu and Ruoyu Wang and David Brumley},
+  journal = {arXiv:2610.31923},
+  year = {2026},
+  eprint = {2610.31923},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CR},
+  url = {https://arxiv.org/abs/2610.31923}
 }
