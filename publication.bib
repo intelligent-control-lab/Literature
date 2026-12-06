@@ -2392,19 +2392,17 @@ Together, these contributions demonstrate how reachable sets can serve as a vers
 
 @article{wen2026bricksim,
       index = {J46},
-      title={BrickSim: A Physics-Based Simulator for Manipulating Interlocking Brick Assemblies}, 
+      title={{BrickSim}: A Physics-Based Simulator for Manipulating Interlocking Brick Assemblies},
       author={Haowei Wen and Ruixuan Liu and Weiyi Piao and Siyu Li and Changliu Liu},
       journal={IEEE Robotics and Automation Letters},
       year={2026},
-      eprint={2603.16853},
-      archivePrefix={arXiv},
-      primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2603.16853}, 
+      doi={10.1109/LRA.2026.3760699},
+      url={https://arxiv.org/abs/2603.16853},
       info={https://intelligent-control-lab.github.io/BrickSim/},
       video={https://www.youtube.com/embed/VGuHfz4yxLU?si=DgrvFaO84QXhAsWv},
       slides={https://intelligent-control-lab.github.io/BrickSim/slides/},
       repository={https://github.com/intelligent-control-lab/BrickSim},
-      abstract={Interlocking brick assemblies provide a standardized yet challenging testbed for contact-rich and long-horizon robotic manipulation, but existing rigid-body simulators do not faithfully capture snap-fit mechanics. We present BrickSim, the first real-time physics-based simulator for interlocking brick assemblies. BrickSim introduces a compact force-based mechanics model for snap-fit connections and solves the resulting internal force distribution using a structured convex quadratic program. Combined with a hybrid architecture that delegates rigid-body dynamics to the underlying physics engine while handling snap-fit mechanics separately, BrickSim enables real-time, high-fidelity simulation of assembly, disassembly, and structural collapse. On 150 real-world assemblies, BrickSim achieves 100% accuracy in static stability prediction with an average solve time of 5 ms. In dynamic drop tests, it also faithfully reproduces real-world structural collapse, precisely mirroring both the occurrence of breakage and the specific breakage locations. Built on Isaac Sim, BrickSim further supports seamless integration with a wide variety of robots and existing pipelines. We demonstrate robotic construction of brick assemblies using BrickSim, highlighting its potential as a foundation for research in dexterous, long-horizon robotic manipulation. BrickSim is open-source, and the code is available at https://github.com/intelligent-control-lab/BrickSim.},
+      abstract={Interlocking brick assemblies provide a standardized yet challenging testbed for contact-rich and long-horizon robotic manipulation, but existing rigid-body simulators do not faithfully capture snap-fit mechanics. We present BrickSim, the first real-time physics-based simulator for interlocking brick assemblies. BrickSim introduces a compact mechanics model for snap-fit connections, reduced to the micro-displacements of the bricks, and solves the resulting internal force distribution by energy minimization. Combined with a hybrid architecture that delegates rigid-body dynamics to the underlying physics engine while handling snap-fit mechanics separately, BrickSim enables real-time, high-fidelity simulation of assembly, disassembly, and structural collapse. On 250 real-world assemblies, BrickSim achieves 97.2% accuracy in static stability prediction with an average solve time of 1.3 ms. In dynamic drop tests, it also closely reproduces real-world structural collapse and breakage patterns. Built on Isaac Sim, BrickSim further supports seamless integration with a wide variety of robots and existing pipelines. We demonstrate robotic construction of brick assemblies using BrickSim, highlighting its potential as a foundation for research in dexterous, long-horizon robotic manipulation.},
 }
 
 @inproceedings{hutchison2026robustness,
